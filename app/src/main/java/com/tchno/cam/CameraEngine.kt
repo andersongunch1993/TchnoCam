@@ -240,9 +240,10 @@ class CameraEngine(private val context: Context, private val listener: Listener)
 
     /** Tamaño de ~50 MP si el sistema lo expone. El Boolean indica modo de resolución máxima. */
     private fun highResSize(c: CameraCharacteristics): Pair<Size, Boolean>? {
-        val standard = (map(c).getOutputSizes(ImageFormat.JPEG).orEmpty() +
-            map(c).getHighResolutionOutputSizes(ImageFormat.JPEG).orEmpty())
-            .maxByOrNull { it.width.toLong() * it.height }
+        val sizes = mutableListOf<Size>()
+        map(c).getOutputSizes(ImageFormat.JPEG)?.let { sizes.addAll(it) }
+        map(c).getHighResolutionOutputSizes(ImageFormat.JPEG)?.let { sizes.addAll(it) }
+        val standard = sizes.maxByOrNull { it.width.toLong() * it.height }
         if (standard != null && standard.width.toLong() * standard.height >= 40_000_000L) return standard to false
         val max = c.get(CameraCharacteristics.SCALER_STREAM_CONFIGURATION_MAP_MAXIMUM_RESOLUTION)
         val big = max?.getOutputSizes(ImageFormat.JPEG)?.maxByOrNull { it.width.toLong() * it.height }
