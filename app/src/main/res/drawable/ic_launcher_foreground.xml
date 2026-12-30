@@ -1,0 +1,17 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- obturador y dial -->
+    <path android:fillColor="#E84D26" android:pathData="M31,34h10a2,2 0,0 1,2 2v4h-14v-4a2,2 0,0 1,2 -2z" />
+    <path android:fillColor="#E84D26" android:pathData="M70,36h8a2,2 0,0 1,2 2v2h-12v-2a2,2 0,0 1,2 -2z" />
+    <!-- cuerpo -->
+    <path android:fillColor="#141414" android:strokeColor="#2C2C2E" android:strokeWidth="1.2"
+        android:pathData="M27,40h54a5,5 0,0 1,5 5v26a5,5 0,0 1,-5 5h-54a5,5 0,0 1,-5 -5v-26a5,5 0,0 1,5 -5z" />
+    <!-- empuñadura -->
+    <path android:fillColor="#333336" android:pathData="M22,45a5,5 0,0 1,5 -5h8v36h-8a5,5 0,0 1,-5 -5z" />
+    <!-- anillo y lente -->
+    <path android:fillColor="#C7C7CC" android:pathData="M60,42a16,16 0,1 1,-0.1 0z" />
+    <path android:fillColor="#0E0E0E" android:pathData="M60,46a12,12 0,1 1,-0.1 0z" />
+    <path android:fillColor="#1F2933" android:pathData="M60,51a7,7 0,1 1,-0.1 0z" />
+    <path android:fillColor="#8E8E93" android:pathData="M56.5,53a2,2 0,1 1,-0.1 0z" />
+</vector>
